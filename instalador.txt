@@ -1,0 +1,51 @@
+1) GUARDAR EL SCRIPT
+- Crear un archivo llamado:
+  instalar_postgres_host.sh
+
+- Pegar dentro el script completo.
+
+2) SI EL SCRIPT ESTÁ EN EL PENDRIVE
+- Conectar el pendrive
+- Abrir terminal
+- Ver el nombre del pendrive:
+  ls /media/$USER
+
+- Entrar al pendrive:
+  cd /media/$USER/NOMBRE_DEL_PENDRIVE
+
+- Verificar que esté el archivo:
+  ls
+
+3) DAR PERMISOS AL SCRIPT
+  chmod +x instalar_postgres_host.sh
+
+4) EJECUTAR EL SCRIPT
+- Opción recomendada:
+  bash instalar_postgres_host.sh
+
+- O también:
+  ./instalar_postgres_host.sh
+
+5) SI QUIERES COPIARLO AL EQUIPO ANTES DE EJECUTARLO
+  cp instalar_postgres_host.sh ~/
+  cd ~
+  chmod +x instalar_postgres_host.sh
+  bash instalar_postgres_host.sh
+
+6) PROBAR SI FUNCIONÓ
+  psql -h localhost -U host -d host -W
+
+- Contraseña:
+  host
+
+7) VERIFICAR SERVICIO
+  sudo systemctl status postgresql
+
+8) SI NECESITAS REINICIAR POSTGRESQL
+  sudo systemctl restart postgresql
+
+9) SI QUIERES ENTRAR COMO postgres
+  sudo -u postgres psql
+
+10) SALIR DE psql
+  \q

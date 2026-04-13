@@ -1,0 +1,15 @@
+Entrar como root en Ubuntu:
+sudo -i
+
+Ver usuario actual:
+whoami
+
+Entrar a PostgreSQL como superuser host:
+psql -h localhost -U host -d host -W
+
+Entrar a PostgreSQL como postgres:
+sudo -u postgres psql
+
+Salir:
+exit
+\q
